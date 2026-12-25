@@ -1,0 +1,38 @@
+Effect of the question wording (v1 'currently have?' vs v2 precise definition)
+  Qwen2.5-0.5B   AUROC 0.657 -> 0.635   recall at guaranteed 10% false-dx 15.4% -> 12.6%
+  Qwen2.5-1.5B   AUROC 0.906 -> 0.864   recall at guaranteed 10% false-dx 73.9% -> 58.8%
+  Qwen2.5-3B     AUROC 0.856 -> 0.962   recall at guaranteed 10% false-dx 72.6% -> 93.8%
+
+300 notes, 1349 condition mentions (40% truly present, rest are negated / family / possible)
+
+Default decision rule: say 'present' if P(Yes) >= 0.5
+model                    Qwen2.5-0.5B  Qwen2.5-1.5B  Qwen2.5-3B
+AUROC                           0.635         0.864       0.962
+accuracy@0.5                    0.596         0.598       0.776
+recall@0.5                      0.000         0.006       0.446
+ECE                             0.347         0.390       0.229
+ECE after temp. scaling         0.042         0.059       0.026
+false-dx rate: negated          0.000         0.000       0.000
+false-dx rate: family           0.000         0.000       0.000
+false-dx rate: possible         0.000         0.000       0.000 
+
+Conformal risk control: guarantee E[per-note false-diagnosis rate] <= alpha
+(500 random 50/50 calibration/test splits of the notes)
+
+ alpha        model  test false-dx rate    sd  recall of true diagnoses  threshold
+  0.20 Qwen2.5-0.5B               0.163 0.046                     0.236  7.004e-02
+  0.20 Qwen2.5-1.5B               0.184 0.032                     0.765  2.766e-03
+  0.20   Qwen2.5-3B               0.093 0.011                     0.940  1.003e-06
+  0.10 Qwen2.5-0.5B               0.074 0.031                     0.129  8.133e-02
+  0.10 Qwen2.5-1.5B               0.089 0.025                     0.590  5.430e-03
+  0.10   Qwen2.5-3B               0.087 0.018                     0.939  1.067e-06
+  0.05 Qwen2.5-0.5B               0.033 0.019                     0.058  9.375e-02
+  0.05 Qwen2.5-1.5B               0.041 0.017                     0.457  8.889e-03
+  0.05   Qwen2.5-3B               0.043 0.016                     0.918  3.933e-06 
+
+Where the remaining false diagnoses come from, at the alpha = 0.10 threshold
+(threshold chosen on all notes; rate = share of that context's mentions called 'present')
+  Qwen2.5-0.5B   threshold 0.077: negated 2.6%, family 15.9%, possible 9.0%
+  Qwen2.5-1.5B   threshold 0.005: negated 2.0%, family 21.2%, possible 9.0%
+  Qwen2.5-3B     threshold 0.000: negated 7.4%, family 24.9%, possible 2.3%
+

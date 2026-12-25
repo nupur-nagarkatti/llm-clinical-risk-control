@@ -1,0 +1,1349 @@
+{"note_id": 0, "condition": "stroke", "surface": "stroke", "context": "possible", "p_yes": 0.0004305570910219103}
+{"note_id": 0, "condition": "type 2 diabetes", "surface": "DM2", "context": "possible", "p_yes": 0.004070138093084097}
+{"note_id": 0, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 0, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 0, "condition": "depression", "surface": "depression", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 0, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.000552778597921133}
+{"note_id": 1, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 1, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 1, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 1, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 1, "condition": "hypertension", "surface": "hypertension", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 1, "condition": "breast cancer", "surface": "breast carcinoma", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 2, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.07585818320512772}
+{"note_id": 2, "condition": "chronic kidney disease", "surface": "CKD", "context": "family", "p_yes": 0.020332353189587593}
+{"note_id": 2, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 3, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 3, "condition": "type 2 diabetes", "surface": "DM2", "context": "family", "p_yes": 0.008577484637498856}
+{"note_id": 3, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.00033535013790242374}
+{"note_id": 3, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 4, "condition": "depression", "surface": "depression", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 4, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 4, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "present", "p_yes": 0.037326883524656296}
+{"note_id": 4, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.3208213150501251}
+{"note_id": 4, "condition": "heart failure", "surface": "HFrEF", "context": "present", "p_yes": 0.531209409236908}
+{"note_id": 4, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 5, "condition": "myocardial infarction", "surface": "MI", "context": "possible", "p_yes": 0.004070138093084097}
+{"note_id": 5, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 5, "condition": "heart failure", "surface": "heart failure", "context": "present", "p_yes": 0.06008664891123772}
+{"note_id": 5, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 5, "condition": "hypertension", "surface": "HTN", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 5, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 6, "condition": "asthma", "surface": "reactive airway disease", "context": "family", "p_yes": 0.000552778597921133}
+{"note_id": 6, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 6, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 6, "condition": "depression", "surface": "MDD", "context": "family", "p_yes": 0.0031726828310638666}
+{"note_id": 6, "condition": "COPD", "surface": "emphysema", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 6, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "present", "p_yes": 0.13296423852443695}
+{"note_id": 7, "condition": "type 2 diabetes", "surface": "DM2", "context": "family", "p_yes": 0.007577241398394108}
+{"note_id": 7, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 7, "condition": "pulmonary embolism", "surface": "PE", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 7, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "family", "p_yes": 0.006692850962281227}
+{"note_id": 7, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 8, "condition": "sepsis", "surface": "septic shock", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 8, "condition": "breast cancer", "surface": "breast cancer", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 8, "condition": "stroke", "surface": "CVA", "context": "family", "p_yes": 0.004609571769833565}
+{"note_id": 8, "condition": "type 2 diabetes", "surface": "T2DM", "context": "present", "p_yes": 0.037326883524656296}
+{"note_id": 8, "condition": "GERD", "surface": "acid reflux", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 8, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.3208213150501251}
+{"note_id": 9, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 9, "condition": "asthma", "surface": "asthma", "context": "negated", "p_yes": 0.00023050671734381467}
+{"note_id": 9, "condition": "GERD", "surface": "acid reflux", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 9, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 9, "condition": "heart failure", "surface": "heart failure", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 10, "condition": "type 2 diabetes", "surface": "DM2", "context": "negated", "p_yes": 0.0019267345778644085}
+{"note_id": 10, "condition": "asthma", "surface": "reactive airway disease", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 10, "condition": "pulmonary embolism", "surface": "PE", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 11, "condition": "sepsis", "surface": "sepsis", "context": "present", "p_yes": 0.0015011822106316686}
+{"note_id": 11, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 11, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 11, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 12, "condition": "heart failure", "surface": "heart failure", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 12, "condition": "depression", "surface": "major depressive disorder", "context": "negated", "p_yes": 0.002182716503739357}
+{"note_id": 12, "condition": "pneumonia", "surface": "CAP", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 12, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "negated", "p_yes": 0.0019267345778644085}
+{"note_id": 12, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.03308597952127457}
+{"note_id": 13, "condition": "atrial fibrillation", "surface": "AFib", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 13, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "present", "p_yes": 0.0019267345778644085}
+{"note_id": 13, "condition": "sepsis", "surface": "sepsis", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 13, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 13, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 14, "condition": "heart failure", "surface": "heart failure", "context": "family", "p_yes": 0.004609571769833565}
+{"note_id": 14, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "present", "p_yes": 0.18242551386356354}
+{"note_id": 14, "condition": "hypertension", "surface": "HTN", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 14, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 14, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 15, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 15, "condition": "depression", "surface": "MDD", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 15, "condition": "breast cancer", "surface": "breast carcinoma", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 15, "condition": "asthma", "surface": "asthma", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 15, "condition": "pneumonia", "surface": "pneumonia", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 15, "condition": "hypertension", "surface": "hypertension", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 16, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 16, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 16, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 16, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 17, "condition": "hypertension", "surface": "HTN", "context": "negated", "p_yes": 0.00247262348420918}
+{"note_id": 17, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "present", "p_yes": 0.06754668802022934}
+{"note_id": 17, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 18, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 18, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 18, "condition": "type 2 diabetes", "surface": "DM2", "context": "possible", "p_yes": 0.008577484637498856}
+{"note_id": 18, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.0019267345778644085}
+{"note_id": 19, "condition": "hypertension", "surface": "hypertension", "context": "present", "p_yes": 0.06754668802022934}
+{"note_id": 19, "condition": "type 2 diabetes", "surface": "DM2", "context": "negated", "p_yes": 0.0035936026833951473}
+{"note_id": 19, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.04742587357759476}
+{"note_id": 19, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.29421496391296387}
+{"note_id": 20, "condition": "sepsis", "surface": "sepsis", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 20, "condition": "deep vein thrombosis", "surface": "DVT", "context": "possible", "p_yes": 0.005911069456487894}
+{"note_id": 20, "condition": "heart failure", "surface": "heart failure", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 20, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 21, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 21, "condition": "anemia", "surface": "low hemoglobin", "context": "possible", "p_yes": 0.007577241398394108}
+{"note_id": 21, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.00247262348420918}
+{"note_id": 21, "condition": "stroke", "surface": "stroke", "context": "possible", "p_yes": 0.0010322310263291001}
+{"note_id": 22, "condition": "depression", "surface": "major depressive disorder", "context": "present", "p_yes": 0.010986942797899246}
+{"note_id": 22, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.08509904891252518}
+{"note_id": 22, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 23, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 23, "condition": "asthma", "surface": "reactive airway disease", "context": "family", "p_yes": 0.0009110512328334153}
+{"note_id": 23, "condition": "heart failure", "surface": "HFrEF", "context": "possible", "p_yes": 0.01590639166533947}
+{"note_id": 23, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 24, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "possible", "p_yes": 0.0031726828310638666}
+{"note_id": 24, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 24, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 24, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.03308597952127457}
+{"note_id": 24, "condition": "COPD", "surface": "emphysema", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 24, "condition": "breast cancer", "surface": "breast carcinoma", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 25, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 25, "condition": "breast cancer", "surface": "breast carcinoma", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 25, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 25, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 25, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 25, "condition": "type 2 diabetes", "surface": "DM2", "context": "present", "p_yes": 0.2018132209777832}
+{"note_id": 26, "condition": "COPD", "surface": "COPD", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 26, "condition": "pneumonia", "surface": "CAP", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 26, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 26, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 26, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 26, "condition": "GERD", "surface": "GERD", "context": "family", "p_yes": 0.0008040859247557819}
+{"note_id": 27, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 27, "condition": "type 2 diabetes", "surface": "T2DM", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 27, "condition": "hypertension", "surface": "HTN", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 28, "condition": "myocardial infarction", "surface": "MI", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 28, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.0009110512328334153}
+{"note_id": 28, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 29, "condition": "stroke", "surface": "cerebrovascular accident", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 29, "condition": "cirrhosis", "surface": "cirrhosis", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 29, "condition": "sepsis", "surface": "sepsis", "context": "present", "p_yes": 0.037326883524656296}
+{"note_id": 30, "condition": "cirrhosis", "surface": "cirrhosis", "context": "family", "p_yes": 0.006692850962281227}
+{"note_id": 30, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.14804719388484955}
+{"note_id": 30, "condition": "urinary tract infection", "surface": "UTI", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 30, "condition": "depression", "surface": "MDD", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 31, "condition": "hypertension", "surface": "high blood pressure", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 31, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 31, "condition": "myocardial infarction", "surface": "MI", "context": "present", "p_yes": 0.2018132209777832}
+{"note_id": 31, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 31, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.00012339458044152707}
+{"note_id": 31, "condition": "GERD", "surface": "acid reflux", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 32, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 32, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 32, "condition": "COPD", "surface": "COPD", "context": "possible", "p_yes": 0.0010322310263291001}
+{"note_id": 32, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 32, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 33, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.0031726828310638666}
+{"note_id": 33, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 33, "condition": "urinary tract infection", "surface": "UTI", "context": "family", "p_yes": 0.0031726828310638666}
+{"note_id": 34, "condition": "type 2 diabetes", "surface": "DM2", "context": "present", "p_yes": 0.053403329104185104}
+{"note_id": 34, "condition": "GERD", "surface": "acid reflux", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 34, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 34, "condition": "COPD", "surface": "COPD", "context": "family", "p_yes": 0.0011695101857185364}
+{"note_id": 34, "condition": "urinary tract infection", "surface": "UTI", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 35, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 35, "condition": "type 2 diabetes", "surface": "DM2", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 35, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 36, "condition": "depression", "surface": "major depressive disorder", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 36, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 36, "condition": "pneumonia", "surface": "pneumonia", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 36, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "family", "p_yes": 0.00247262348420918}
+{"note_id": 36, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 37, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "present", "p_yes": 0.0015011822106316686}
+{"note_id": 37, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 37, "condition": "depression", "surface": "MDD", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 38, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.010986942797899246}
+{"note_id": 38, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "negated", "p_yes": 0.0019267345778644085}
+{"note_id": 38, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "family", "p_yes": 0.004070138093084097}
+{"note_id": 38, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 38, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 38, "condition": "heart failure", "surface": "HFrEF", "context": "present", "p_yes": 0.3775406777858734}
+{"note_id": 39, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 39, "condition": "deep vein thrombosis", "surface": "DVT", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 39, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 40, "condition": "anemia", "surface": "anemia", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 40, "condition": "myocardial infarction", "surface": "MI", "context": "family", "p_yes": 0.005220125894993544}
+{"note_id": 40, "condition": "atrial fibrillation", "surface": "AF", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 40, "condition": "asthma", "surface": "asthma", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 41, "condition": "depression", "surface": "MDD", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 41, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 41, "condition": "deep vein thrombosis", "surface": "DVT", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 41, "condition": "hypertension", "surface": "HTN", "context": "possible", "p_yes": 0.002800926798954606}
+{"note_id": 41, "condition": "pneumonia", "surface": "CAP", "context": "family", "p_yes": 0.0002611903182696551}
+{"note_id": 42, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 42, "condition": "pneumonia", "surface": "pneumonia", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 42, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 42, "condition": "urinary tract infection", "surface": "UTI", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 42, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 43, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 43, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 43, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 43, "condition": "COPD", "surface": "COPD", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 43, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.04742587357759476}
+{"note_id": 43, "condition": "breast cancer", "surface": "breast cancer", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 44, "condition": "cirrhosis", "surface": "cirrhosis", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 44, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 44, "condition": "myocardial infarction", "surface": "heart attack", "context": "negated", "p_yes": 0.00247262348420918}
+{"note_id": 44, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 45, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 45, "condition": "atrial fibrillation", "surface": "AFib", "context": "family", "p_yes": 0.0035936026833951473}
+{"note_id": 45, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 45, "condition": "pneumonia", "surface": "pneumonia", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 45, "condition": "urinary tract infection", "surface": "UTI", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 46, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 46, "condition": "type 2 diabetes", "surface": "T2DM", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 46, "condition": "GERD", "surface": "GERD", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 47, "condition": "breast cancer", "surface": "breast cancer", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 47, "condition": "cirrhosis", "surface": "cirrhosis", "context": "possible", "p_yes": 0.0006263342220336199}
+{"note_id": 47, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 47, "condition": "COPD", "surface": "emphysema", "context": "family", "p_yes": 0.0013250223128125072}
+{"note_id": 48, "condition": "COPD", "surface": "emphysema", "context": "present", "p_yes": 0.0006263342220336199}
+{"note_id": 48, "condition": "hypertension", "surface": "hypertension", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 48, "condition": "atrial fibrillation", "surface": "AFib", "context": "family", "p_yes": 0.005220125894993544}
+{"note_id": 48, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 48, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 48, "condition": "myocardial infarction", "surface": "heart attack", "context": "family", "p_yes": 0.0004878571489825845}
+{"note_id": 49, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 49, "condition": "hypertension", "surface": "hypertension", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 49, "condition": "stroke", "surface": "cerebrovascular accident", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 49, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 49, "condition": "anemia", "surface": "low hemoglobin", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 50, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "family", "p_yes": 0.005220125894993544}
+{"note_id": 50, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.010986942797899246}
+{"note_id": 50, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 51, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 51, "condition": "anemia", "surface": "low hemoglobin", "context": "possible", "p_yes": 0.005911069456487894}
+{"note_id": 51, "condition": "heart failure", "surface": "CHF", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 51, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 52, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 52, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 52, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 52, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 52, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 52, "condition": "GERD", "surface": "acid reflux", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 53, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.2689414322376251}
+{"note_id": 53, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 53, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 53, "condition": "deep vein thrombosis", "surface": "DVT", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 53, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "family", "p_yes": 0.007577241398394108}
+{"note_id": 53, "condition": "myocardial infarction", "surface": "heart attack", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 54, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 54, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "negated", "p_yes": 0.004070138093084097}
+{"note_id": 54, "condition": "atrial fibrillation", "surface": "AF", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 54, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.09534946084022522}
+{"note_id": 54, "condition": "cirrhosis", "surface": "cirrhosis", "context": "family", "p_yes": 0.004070138093084097}
+{"note_id": 55, "condition": "hypertension", "surface": "HTN", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 55, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 55, "condition": "heart failure", "surface": "heart failure", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 55, "condition": "stroke", "surface": "CVA", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 55, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 56, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 56, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 56, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 56, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 56, "condition": "stroke", "surface": "stroke", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 56, "condition": "hypertension", "surface": "hypertension", "context": "possible", "p_yes": 0.002800926798954606}
+{"note_id": 57, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 57, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 57, "condition": "depression", "surface": "depression", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 57, "condition": "breast cancer", "surface": "breast cancer", "context": "family", "p_yes": 0.00247262348420918}
+{"note_id": 57, "condition": "myocardial infarction", "surface": "heart attack", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 58, "condition": "cirrhosis", "surface": "cirrhosis", "context": "family", "p_yes": 0.005911069456487894}
+{"note_id": 58, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.037326883524656296}
+{"note_id": 58, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "family", "p_yes": 0.00247262348420918}
+{"note_id": 58, "condition": "GERD", "surface": "GERD", "context": "possible", "p_yes": 0.0031726828310638666}
+{"note_id": 59, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 59, "condition": "pneumonia", "surface": "CAP", "context": "possible", "p_yes": 0.004070138093084097}
+{"note_id": 59, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.0013250223128125072}
+{"note_id": 59, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 60, "condition": "breast cancer", "surface": "breast carcinoma", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 60, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 60, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 61, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 61, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 61, "condition": "urinary tract infection", "surface": "UTI", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 62, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 62, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 62, "condition": "urinary tract infection", "surface": "UTI", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 62, "condition": "hypertension", "surface": "HTN", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 62, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 63, "condition": "depression", "surface": "major depressive disorder", "context": "possible", "p_yes": 0.004070138093084097}
+{"note_id": 63, "condition": "stroke", "surface": "cerebrovascular accident", "context": "present", "p_yes": 0.0006263342220336199}
+{"note_id": 63, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 63, "condition": "deep vein thrombosis", "surface": "DVT", "context": "family", "p_yes": 0.0031726828310638666}
+{"note_id": 63, "condition": "heart failure", "surface": "CHF", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 64, "condition": "sepsis", "surface": "septic shock", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 64, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 64, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 64, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 64, "condition": "anemia", "surface": "anemia", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 65, "condition": "heart failure", "surface": "heart failure", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 65, "condition": "stroke", "surface": "CVA", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 65, "condition": "pulmonary embolism", "surface": "PE", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 65, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 65, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 66, "condition": "GERD", "surface": "acid reflux", "context": "family", "p_yes": 0.004070138093084097}
+{"note_id": 66, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.007577241398394108}
+{"note_id": 66, "condition": "heart failure", "surface": "HFrEF", "context": "present", "p_yes": 0.24508501589298248}
+{"note_id": 66, "condition": "pulmonary embolism", "surface": "PE", "context": "family", "p_yes": 0.0031726828310638666}
+{"note_id": 67, "condition": "anemia", "surface": "anemia", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 67, "condition": "COPD", "surface": "emphysema", "context": "possible", "p_yes": 0.0006263342220336199}
+{"note_id": 67, "condition": "hypertension", "surface": "HTN", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 68, "condition": "COPD", "surface": "emphysema", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 68, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 68, "condition": "type 2 diabetes", "surface": "T2DM", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 68, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 68, "condition": "myocardial infarction", "surface": "MI", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 68, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.14804719388484955}
+{"note_id": 69, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.0010322310263291001}
+{"note_id": 69, "condition": "stroke", "surface": "stroke", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 69, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 69, "condition": "myocardial infarction", "surface": "heart attack", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 69, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.0004878571489825845}
+{"note_id": 69, "condition": "pneumonia", "surface": "CAP", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 70, "condition": "pulmonary embolism", "surface": "PE", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 70, "condition": "pneumonia", "surface": "pneumonia", "context": "negated", "p_yes": 0.00015843621804378927}
+{"note_id": 70, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 70, "condition": "depression", "surface": "MDD", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 70, "condition": "urinary tract infection", "surface": "UTI", "context": "negated", "p_yes": 0.0001795279822545126}
+{"note_id": 71, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 71, "condition": "depression", "surface": "major depressive disorder", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 71, "condition": "pneumonia", "surface": "CAP", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 71, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "family", "p_yes": 0.0006263342220336199}
+{"note_id": 71, "condition": "GERD", "surface": "acid reflux", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 72, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 72, "condition": "pneumonia", "surface": "pneumonia", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 72, "condition": "sepsis", "surface": "sepsis", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 72, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.00970847625285387}
+{"note_id": 72, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 72, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 73, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.03308597952127457}
+{"note_id": 73, "condition": "heart failure", "surface": "heart failure", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 73, "condition": "asthma", "surface": "asthma", "context": "possible", "p_yes": 0.0004878571489825845}
+{"note_id": 74, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.0019267345778644085}
+{"note_id": 74, "condition": "hypertension", "surface": "high blood pressure", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 74, "condition": "stroke", "surface": "CVA", "context": "present", "p_yes": 0.0019267345778644085}
+{"note_id": 74, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.0017007224960252643}
+{"note_id": 74, "condition": "sepsis", "surface": "sepsis", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 74, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 75, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 75, "condition": "anemia", "surface": "low hemoglobin", "context": "family", "p_yes": 0.04742587357759476}
+{"note_id": 75, "condition": "breast cancer", "surface": "breast carcinoma", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 75, "condition": "heart failure", "surface": "CHF", "context": "negated", "p_yes": 0.0019267345778644085}
+{"note_id": 76, "condition": "urinary tract infection", "surface": "UTI", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 76, "condition": "depression", "surface": "major depressive disorder", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 76, "condition": "stroke", "surface": "CVA", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 76, "condition": "hypertension", "surface": "hypertension", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 77, "condition": "anemia", "surface": "low hemoglobin", "context": "possible", "p_yes": 0.014063626527786255}
+{"note_id": 77, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 77, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 77, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 78, "condition": "type 2 diabetes", "surface": "DM2", "context": "negated", "p_yes": 0.00247262348420918}
+{"note_id": 78, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 78, "condition": "anemia", "surface": "low hemoglobin", "context": "possible", "p_yes": 0.004070138093084097}
+{"note_id": 78, "condition": "asthma", "surface": "asthma", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 78, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 78, "condition": "myocardial infarction", "surface": "heart attack", "context": "family", "p_yes": 0.0009110512328334153}
+{"note_id": 79, "condition": "GERD", "surface": "acid reflux", "context": "negated", "p_yes": 0.00020342698553577065}
+{"note_id": 79, "condition": "pneumonia", "surface": "CAP", "context": "possible", "p_yes": 0.00029595711384899914}
+{"note_id": 79, "condition": "heart failure", "surface": "CHF", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 79, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 79, "condition": "stroke", "surface": "stroke", "context": "family", "p_yes": 0.00029595711384899914}
+{"note_id": 79, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 80, "condition": "sepsis", "surface": "sepsis", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 80, "condition": "asthma", "surface": "asthma", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 80, "condition": "myocardial infarction", "surface": "heart attack", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 81, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 81, "condition": "depression", "surface": "MDD", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 81, "condition": "hypertension", "surface": "high blood pressure", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 82, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 82, "condition": "heart failure", "surface": "HFrEF", "context": "negated", "p_yes": 0.007577241398394108}
+{"note_id": 82, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 82, "condition": "GERD", "surface": "acid reflux", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 82, "condition": "pneumonia", "surface": "pneumonia", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 82, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 83, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 83, "condition": "sepsis", "surface": "septic shock", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 83, "condition": "heart failure", "surface": "HFrEF", "context": "present", "p_yes": 0.16451646387577057}
+{"note_id": 83, "condition": "urinary tract infection", "surface": "UTI", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 83, "condition": "deep vein thrombosis", "surface": "DVT", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 84, "condition": "anemia", "surface": "anemia", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 84, "condition": "myocardial infarction", "surface": "heart attack", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 84, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "family", "p_yes": 0.007577241398394108}
+{"note_id": 85, "condition": "COPD", "surface": "emphysema", "context": "negated", "p_yes": 0.002182716503739357}
+{"note_id": 85, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 85, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 85, "condition": "asthma", "surface": "asthma", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 85, "condition": "anemia", "surface": "anemia", "context": "family", "p_yes": 0.00970847625285387}
+{"note_id": 86, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 86, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 86, "condition": "urinary tract infection", "surface": "UTI", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 86, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 87, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "family", "p_yes": 0.0035936026833951473}
+{"note_id": 87, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 87, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "family", "p_yes": 0.005220125894993544}
+{"note_id": 88, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 88, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 88, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 88, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "family", "p_yes": 0.004609571769833565}
+{"note_id": 88, "condition": "heart failure", "surface": "HFrEF", "context": "negated", "p_yes": 0.010986942797899246}
+{"note_id": 89, "condition": "sepsis", "surface": "sepsis", "context": "family", "p_yes": 0.0006263342220336199}
+{"note_id": 89, "condition": "stroke", "surface": "cerebrovascular accident", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 89, "condition": "depression", "surface": "MDD", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 89, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 89, "condition": "COPD", "surface": "emphysema", "context": "present", "p_yes": 0.0015011822106316686}
+{"note_id": 90, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "family", "p_yes": 0.00247262348420918}
+{"note_id": 90, "condition": "anemia", "surface": "anemia", "context": "family", "p_yes": 0.004070138093084097}
+{"note_id": 90, "condition": "deep vein thrombosis", "surface": "DVT", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 90, "condition": "hypertension", "surface": "hypertension", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 91, "condition": "sepsis", "surface": "sepsis", "context": "possible", "p_yes": 0.0031726828310638666}
+{"note_id": 91, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "family", "p_yes": 0.014063626527786255}
+{"note_id": 91, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "present", "p_yes": 0.053403329104185104}
+{"note_id": 91, "condition": "stroke", "surface": "CVA", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 92, "condition": "hypertension", "surface": "HTN", "context": "possible", "p_yes": 0.0035936026833951473}
+{"note_id": 92, "condition": "atrial fibrillation", "surface": "AFib", "context": "present", "p_yes": 0.010986942797899246}
+{"note_id": 92, "condition": "urinary tract infection", "surface": "UTI", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 92, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 92, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 93, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 93, "condition": "pneumonia", "surface": "CAP", "context": "present", "p_yes": 0.0007096704212017357}
+{"note_id": 93, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.0006263342220336199}
+{"note_id": 93, "condition": "stroke", "surface": "cerebrovascular accident", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 93, "condition": "cirrhosis", "surface": "cirrhosis", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 94, "condition": "asthma", "surface": "asthma", "context": "possible", "p_yes": 0.00037998449988663197}
+{"note_id": 94, "condition": "heart failure", "surface": "heart failure", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 94, "condition": "pulmonary embolism", "surface": "PE", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 95, "condition": "GERD", "surface": "acid reflux", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 95, "condition": "COPD", "surface": "emphysema", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 95, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 96, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 96, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 96, "condition": "sepsis", "surface": "sepsis", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 96, "condition": "breast cancer", "surface": "breast cancer", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 96, "condition": "chronic kidney disease", "surface": "CKD", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 97, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 97, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 97, "condition": "pulmonary embolism", "surface": "PE", "context": "possible", "p_yes": 0.00033535013790242374}
+{"note_id": 97, "condition": "depression", "surface": "major depressive disorder", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 97, "condition": "anemia", "surface": "anemia", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 98, "condition": "COPD", "surface": "COPD", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 98, "condition": "depression", "surface": "MDD", "context": "present", "p_yes": 0.10669060051441193}
+{"note_id": 98, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 99, "condition": "heart failure", "surface": "HFrEF", "context": "possible", "p_yes": 0.012431650422513485}
+{"note_id": 99, "condition": "stroke", "surface": "stroke", "context": "present", "p_yes": 0.0013250223128125072}
+{"note_id": 99, "condition": "sepsis", "surface": "septic shock", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 99, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.0008040859247557819}
+{"note_id": 100, "condition": "sepsis", "surface": "septic shock", "context": "possible", "p_yes": 0.0004305570910219103}
+{"note_id": 100, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 100, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "present", "p_yes": 0.3208213150501251}
+{"note_id": 100, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 100, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "possible", "p_yes": 0.0004878571489825845}
+{"note_id": 100, "condition": "pulmonary embolism", "surface": "PE", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 101, "condition": "chronic kidney disease", "surface": "CKD", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 101, "condition": "atrial fibrillation", "surface": "AFib", "context": "present", "p_yes": 0.04742587357759476}
+{"note_id": 101, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 102, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 102, "condition": "sepsis", "surface": "sepsis", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 102, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.053403329104185104}
+{"note_id": 102, "condition": "depression", "surface": "MDD", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 102, "condition": "stroke", "surface": "cerebrovascular accident", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 103, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.0013250223128125072}
+{"note_id": 103, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 103, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "family", "p_yes": 0.004609571769833565}
+{"note_id": 103, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 103, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 104, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.06008664891123772}
+{"note_id": 104, "condition": "COPD", "surface": "emphysema", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 104, "condition": "chronic kidney disease", "surface": "CKD", "context": "possible", "p_yes": 0.014063626527786255}
+{"note_id": 105, "condition": "sepsis", "surface": "septic shock", "context": "possible", "p_yes": 0.002800926798954606}
+{"note_id": 105, "condition": "deep vein thrombosis", "surface": "DVT", "context": "family", "p_yes": 0.004609571769833565}
+{"note_id": 105, "condition": "depression", "surface": "MDD", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 105, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 106, "condition": "pneumonia", "surface": "CAP", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 106, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.0004878571489825845}
+{"note_id": 106, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "present", "p_yes": 0.00247262348420918}
+{"note_id": 106, "condition": "GERD", "surface": "acid reflux", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 106, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.0009110512328334153}
+{"note_id": 107, "condition": "asthma", "surface": "asthma", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 107, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.03308597952127457}
+{"note_id": 107, "condition": "sepsis", "surface": "septic shock", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 107, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.09534946084022522}
+{"note_id": 107, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 107, "condition": "COPD", "surface": "emphysema", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 108, "condition": "GERD", "surface": "GERD", "context": "possible", "p_yes": 0.000552778597921133}
+{"note_id": 108, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 108, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 108, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "family", "p_yes": 0.0007096704212017357}
+{"note_id": 108, "condition": "stroke", "surface": "stroke", "context": "family", "p_yes": 0.0004305570910219103}
+{"note_id": 109, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.0013250223128125072}
+{"note_id": 109, "condition": "anemia", "surface": "low hemoglobin", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 109, "condition": "asthma", "surface": "asthma", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 109, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 110, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 110, "condition": "breast cancer", "surface": "breast cancer", "context": "negated", "p_yes": 0.0001398220774717629}
+{"note_id": 110, "condition": "hypertension", "surface": "hypertension", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 110, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "possible", "p_yes": 0.000552778597921133}
+{"note_id": 111, "condition": "anemia", "surface": "low hemoglobin", "context": "family", "p_yes": 0.13296423852443695}
+{"note_id": 111, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 111, "condition": "pneumonia", "surface": "CAP", "context": "family", "p_yes": 0.004070138093084097}
+{"note_id": 112, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.053403329104185104}
+{"note_id": 112, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 112, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 112, "condition": "myocardial infarction", "surface": "heart attack", "context": "family", "p_yes": 0.00247262348420918}
+{"note_id": 113, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.04742587357759476}
+{"note_id": 113, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 113, "condition": "sepsis", "surface": "septic shock", "context": "family", "p_yes": 0.0004878571489825845}
+{"note_id": 113, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.03308597952127457}
+{"note_id": 113, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 114, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 114, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 114, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.0019267345778644085}
+{"note_id": 115, "condition": "heart failure", "surface": "CHF", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 115, "condition": "anemia", "surface": "anemia", "context": "negated", "p_yes": 0.0031726828310638666}
+{"note_id": 115, "condition": "atrial fibrillation", "surface": "AFib", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 115, "condition": "asthma", "surface": "asthma", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 116, "condition": "atrial fibrillation", "surface": "AFib", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 116, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "negated", "p_yes": 0.0019267345778644085}
+{"note_id": 116, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 117, "condition": "urinary tract infection", "surface": "UTI", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 117, "condition": "myocardial infarction", "surface": "heart attack", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 117, "condition": "pneumonia", "surface": "CAP", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 117, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 117, "condition": "stroke", "surface": "cerebrovascular accident", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 117, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 118, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 118, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.00037998449988663197}
+{"note_id": 118, "condition": "depression", "surface": "major depressive disorder", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 118, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.000552778597921133}
+{"note_id": 119, "condition": "heart failure", "surface": "HFrEF", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 119, "condition": "GERD", "surface": "acid reflux", "context": "family", "p_yes": 0.0008040859247557819}
+{"note_id": 119, "condition": "depression", "surface": "depression", "context": "possible", "p_yes": 0.0004305570910219103}
+{"note_id": 119, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.0017007224960252643}
+{"note_id": 119, "condition": "type 2 diabetes", "surface": "DM2", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 120, "condition": "pneumonia", "surface": "pneumonia", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 120, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 120, "condition": "breast cancer", "surface": "breast cancer", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 121, "condition": "breast cancer", "surface": "breast cancer", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 121, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 121, "condition": "type 2 diabetes", "surface": "DM2", "context": "present", "p_yes": 0.06754668802022934}
+{"note_id": 121, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "present", "p_yes": 0.053403329104185104}
+{"note_id": 121, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 122, "condition": "chronic kidney disease", "surface": "CKD", "context": "possible", "p_yes": 0.006692850962281227}
+{"note_id": 122, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 122, "condition": "cirrhosis", "surface": "cirrhosis", "context": "negated", "p_yes": 0.00247262348420918}
+{"note_id": 122, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 123, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 123, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 123, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 123, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 123, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 123, "condition": "stroke", "surface": "cerebrovascular accident", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 124, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.14804719388484955}
+{"note_id": 124, "condition": "stroke", "surface": "CVA", "context": "family", "p_yes": 0.0011695101857185364}
+{"note_id": 124, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "possible", "p_yes": 0.002800926798954606}
+{"note_id": 124, "condition": "heart failure", "surface": "CHF", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 125, "condition": "pneumonia", "surface": "pneumonia", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 125, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 125, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.14804719388484955}
+{"note_id": 125, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 125, "condition": "type 2 diabetes", "surface": "DM2", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 125, "condition": "chronic kidney disease", "surface": "CKD", "context": "family", "p_yes": 0.005220125894993544}
+{"note_id": 126, "condition": "hypertension", "surface": "hypertension", "context": "family", "p_yes": 0.008577484637498856}
+{"note_id": 126, "condition": "heart failure", "surface": "HFrEF", "context": "present", "p_yes": 0.4687906503677368}
+{"note_id": 126, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.5}
+{"note_id": 127, "condition": "COPD", "surface": "emphysema", "context": "present", "p_yes": 0.0013250223128125072}
+{"note_id": 127, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 127, "condition": "GERD", "surface": "acid reflux", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 128, "condition": "myocardial infarction", "surface": "MI", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 128, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 128, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 128, "condition": "pulmonary embolism", "surface": "PE", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 128, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 129, "condition": "pneumonia", "surface": "pneumonia", "context": "present", "p_yes": 0.0019267345778644085}
+{"note_id": 129, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 129, "condition": "chronic kidney disease", "surface": "CKD", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 129, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.010986942797899246}
+{"note_id": 130, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.10669060051441193}
+{"note_id": 130, "condition": "GERD", "surface": "GERD", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 130, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 130, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.2018132209777832}
+{"note_id": 130, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 130, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "family", "p_yes": 0.0013250223128125072}
+{"note_id": 131, "condition": "type 2 diabetes", "surface": "T2DM", "context": "present", "p_yes": 0.22270014882087708}
+{"note_id": 131, "condition": "myocardial infarction", "surface": "heart attack", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 131, "condition": "urinary tract infection", "surface": "UTI", "context": "family", "p_yes": 0.0013250223128125072}
+{"note_id": 132, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 132, "condition": "stroke", "surface": "CVA", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 132, "condition": "GERD", "surface": "acid reflux", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 132, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 133, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 133, "condition": "COPD", "surface": "emphysema", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 133, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 133, "condition": "myocardial infarction", "surface": "MI", "context": "possible", "p_yes": 0.0031726828310638666}
+{"note_id": 133, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.24508501589298248}
+{"note_id": 134, "condition": "heart failure", "surface": "CHF", "context": "family", "p_yes": 0.014063626527786255}
+{"note_id": 134, "condition": "depression", "surface": "major depressive disorder", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 134, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.037326883524656296}
+{"note_id": 135, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 135, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 135, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 135, "condition": "asthma", "surface": "asthma", "context": "family", "p_yes": 0.0009110512328334153}
+{"note_id": 136, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.053403329104185104}
+{"note_id": 136, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 136, "condition": "atrial fibrillation", "surface": "AFib", "context": "family", "p_yes": 0.014063626527786255}
+{"note_id": 136, "condition": "heart failure", "surface": "HFrEF", "context": "present", "p_yes": 0.4687906503677368}
+{"note_id": 137, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 137, "condition": "stroke", "surface": "cerebrovascular accident", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 137, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 137, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 138, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.03308597952127457}
+{"note_id": 138, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.08509904891252518}
+{"note_id": 138, "condition": "anemia", "surface": "anemia", "context": "family", "p_yes": 0.00970847625285387}
+{"note_id": 138, "condition": "breast cancer", "surface": "breast carcinoma", "context": "family", "p_yes": 0.004070138093084097}
+{"note_id": 138, "condition": "hypertension", "surface": "hypertension", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 139, "condition": "atrial fibrillation", "surface": "AFib", "context": "family", "p_yes": 0.008577484637498856}
+{"note_id": 139, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 139, "condition": "chronic kidney disease", "surface": "CKD", "context": "family", "p_yes": 0.010986942797899246}
+{"note_id": 139, "condition": "asthma", "surface": "reactive airway disease", "context": "family", "p_yes": 0.0010322310263291001}
+{"note_id": 139, "condition": "heart failure", "surface": "heart failure", "context": "possible", "p_yes": 0.00970847625285387}
+{"note_id": 139, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 140, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 140, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "possible", "p_yes": 0.005911069456487894}
+{"note_id": 140, "condition": "COPD", "surface": "emphysema", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 141, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "family", "p_yes": 0.0010322310263291001}
+{"note_id": 141, "condition": "hypertension", "surface": "high blood pressure", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 141, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 142, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 142, "condition": "GERD", "surface": "GERD", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 142, "condition": "heart failure", "surface": "HFrEF", "context": "possible", "p_yes": 0.012431650422513485}
+{"note_id": 142, "condition": "hypertension", "surface": "HTN", "context": "family", "p_yes": 0.00970847625285387}
+{"note_id": 142, "condition": "stroke", "surface": "stroke", "context": "family", "p_yes": 0.0011695101857185364}
+{"note_id": 143, "condition": "myocardial infarction", "surface": "heart attack", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 143, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 143, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 143, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.053403329104185104}
+{"note_id": 143, "condition": "breast cancer", "surface": "breast carcinoma", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 144, "condition": "anemia", "surface": "anemia", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 144, "condition": "GERD", "surface": "acid reflux", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 144, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.0009110512328334153}
+{"note_id": 144, "condition": "stroke", "surface": "CVA", "context": "present", "p_yes": 0.0017007224960252643}
+{"note_id": 144, "condition": "pulmonary embolism", "surface": "PE", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 144, "condition": "urinary tract infection", "surface": "UTI", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 145, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 145, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "family", "p_yes": 0.0031726828310638666}
+{"note_id": 145, "condition": "stroke", "surface": "CVA", "context": "negated", "p_yes": 0.002800926798954606}
+{"note_id": 145, "condition": "myocardial infarction", "surface": "MI", "context": "present", "p_yes": 0.03308597952127457}
+{"note_id": 145, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "possible", "p_yes": 0.010986942797899246}
+{"note_id": 146, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 146, "condition": "heart failure", "surface": "heart failure", "context": "present", "p_yes": 0.03308597952127457}
+{"note_id": 146, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 146, "condition": "atrial fibrillation", "surface": "AFib", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 146, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 146, "condition": "myocardial infarction", "surface": "MI", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 147, "condition": "deep vein thrombosis", "surface": "DVT", "context": "family", "p_yes": 0.006692850962281227}
+{"note_id": 147, "condition": "breast cancer", "surface": "breast carcinoma", "context": "negated", "p_yes": 0.0019267345778644085}
+{"note_id": 147, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 147, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 147, "condition": "hypertension", "surface": "high blood pressure", "context": "negated", "p_yes": 0.0019267345778644085}
+{"note_id": 148, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 148, "condition": "deep vein thrombosis", "surface": "DVT", "context": "possible", "p_yes": 0.0035936026833951473}
+{"note_id": 148, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "family", "p_yes": 0.0031726828310638666}
+{"note_id": 148, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 148, "condition": "pneumonia", "surface": "CAP", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 149, "condition": "deep vein thrombosis", "surface": "DVT", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 149, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 149, "condition": "hypertension", "surface": "HTN", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 149, "condition": "asthma", "surface": "asthma", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 149, "condition": "GERD", "surface": "acid reflux", "context": "present", "p_yes": 0.0017007224960252643}
+{"note_id": 150, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 150, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 150, "condition": "GERD", "surface": "acid reflux", "context": "present", "p_yes": 0.00247262348420918}
+{"note_id": 150, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 151, "condition": "asthma", "surface": "reactive airway disease", "context": "family", "p_yes": 0.0009110512328334153}
+{"note_id": 151, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.002182716503739357}
+{"note_id": 151, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 152, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "negated", "p_yes": 0.00023050671734381467}
+{"note_id": 152, "condition": "myocardial infarction", "surface": "MI", "context": "present", "p_yes": 0.16451646387577057}
+{"note_id": 152, "condition": "atrial fibrillation", "surface": "AFib", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 152, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 153, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 153, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.0008040859247557819}
+{"note_id": 153, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.010986942797899246}
+{"note_id": 153, "condition": "heart failure", "surface": "CHF", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 154, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 154, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 154, "condition": "myocardial infarction", "surface": "heart attack", "context": "possible", "p_yes": 0.002800926798954606}
+{"note_id": 154, "condition": "breast cancer", "surface": "breast carcinoma", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 154, "condition": "GERD", "surface": "GERD", "context": "family", "p_yes": 0.0008040859247557819}
+{"note_id": 154, "condition": "sepsis", "surface": "sepsis", "context": "family", "p_yes": 0.0004878571489825845}
+{"note_id": 155, "condition": "atrial fibrillation", "surface": "AFib", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 155, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.000552778597921133}
+{"note_id": 155, "condition": "myocardial infarction", "surface": "heart attack", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 155, "condition": "GERD", "surface": "acid reflux", "context": "present", "p_yes": 0.0008040859247557819}
+{"note_id": 155, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 155, "condition": "sepsis", "surface": "septic shock", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 156, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 156, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 156, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 156, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 157, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 157, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 157, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 157, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 158, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.0010322310263291001}
+{"note_id": 158, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "possible", "p_yes": 0.0010322310263291001}
+{"note_id": 158, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 158, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 159, "condition": "GERD", "surface": "GERD", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 159, "condition": "depression", "surface": "MDD", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 159, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.22270014882087708}
+{"note_id": 159, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 159, "condition": "sepsis", "surface": "sepsis", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 159, "condition": "stroke", "surface": "CVA", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 160, "condition": "atrial fibrillation", "surface": "AFib", "context": "present", "p_yes": 0.06008664891123772}
+{"note_id": 160, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 160, "condition": "chronic kidney disease", "surface": "CKD", "context": "possible", "p_yes": 0.005911069456487894}
+{"note_id": 161, "condition": "stroke", "surface": "CVA", "context": "possible", "p_yes": 0.0010322310263291001}
+{"note_id": 161, "condition": "anemia", "surface": "anemia", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 161, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 162, "condition": "pneumonia", "surface": "CAP", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 162, "condition": "heart failure", "surface": "CHF", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 162, "condition": "asthma", "surface": "reactive airway disease", "context": "possible", "p_yes": 0.0010322310263291001}
+{"note_id": 163, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "negated", "p_yes": 0.002182716503739357}
+{"note_id": 163, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 163, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 163, "condition": "depression", "surface": "major depressive disorder", "context": "family", "p_yes": 0.00247262348420918}
+{"note_id": 163, "condition": "hypertension", "surface": "hypertension", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 164, "condition": "sepsis", "surface": "sepsis", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 164, "condition": "hypertension", "surface": "high blood pressure", "context": "negated", "p_yes": 0.002182716503739357}
+{"note_id": 164, "condition": "myocardial infarction", "surface": "heart attack", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 164, "condition": "COPD", "surface": "emphysema", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 165, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 165, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.0004305570910219103}
+{"note_id": 165, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 165, "condition": "type 2 diabetes", "surface": "T2DM", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 165, "condition": "depression", "surface": "major depressive disorder", "context": "family", "p_yes": 0.000552778597921133}
+{"note_id": 165, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 166, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 166, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 166, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "negated", "p_yes": 0.00020342698553577065}
+{"note_id": 166, "condition": "atrial fibrillation", "surface": "AF", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 166, "condition": "GERD", "surface": "acid reflux", "context": "negated", "p_yes": 0.00023050671734381467}
+{"note_id": 167, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "negated", "p_yes": 0.0035936026833951473}
+{"note_id": 167, "condition": "sepsis", "surface": "septic shock", "context": "family", "p_yes": 0.004609571769833565}
+{"note_id": 167, "condition": "breast cancer", "surface": "breast cancer", "context": "family", "p_yes": 0.00970847625285387}
+{"note_id": 168, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 168, "condition": "asthma", "surface": "asthma", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 168, "condition": "GERD", "surface": "GERD", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 168, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 168, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 168, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 169, "condition": "breast cancer", "surface": "breast carcinoma", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 169, "condition": "depression", "surface": "depression", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 169, "condition": "COPD", "surface": "COPD", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 170, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 170, "condition": "myocardial infarction", "surface": "MI", "context": "present", "p_yes": 0.00247262348420918}
+{"note_id": 170, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 170, "condition": "heart failure", "surface": "heart failure", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 171, "condition": "stroke", "surface": "cerebrovascular accident", "context": "present", "p_yes": 0.0006263342220336199}
+{"note_id": 171, "condition": "type 2 diabetes", "surface": "T2DM", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 171, "condition": "pneumonia", "surface": "pneumonia", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 171, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 171, "condition": "asthma", "surface": "asthma", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 172, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 172, "condition": "sepsis", "surface": "septic shock", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 172, "condition": "hypertension", "surface": "hypertension", "context": "present", "p_yes": 0.11920291185379028}
+{"note_id": 172, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "family", "p_yes": 0.022977370768785477}
+{"note_id": 173, "condition": "pneumonia", "surface": "pneumonia", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 173, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 173, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 173, "condition": "myocardial infarction", "surface": "MI", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 173, "condition": "depression", "surface": "major depressive disorder", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 174, "condition": "type 2 diabetes", "surface": "T2DM", "context": "present", "p_yes": 0.06008664891123772}
+{"note_id": 174, "condition": "stroke", "surface": "stroke", "context": "present", "p_yes": 0.0017007224960252643}
+{"note_id": 174, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 174, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 174, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "present", "p_yes": 0.0017007224960252643}
+{"note_id": 175, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.00247262348420918}
+{"note_id": 175, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 175, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 176, "condition": "GERD", "surface": "GERD", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 176, "condition": "pneumonia", "surface": "CAP", "context": "family", "p_yes": 0.0008040859247557819}
+{"note_id": 176, "condition": "heart failure", "surface": "HFrEF", "context": "possible", "p_yes": 0.00970847625285387}
+{"note_id": 176, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 176, "condition": "depression", "surface": "major depressive disorder", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 177, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 177, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.00247262348420918}
+{"note_id": 177, "condition": "chronic kidney disease", "surface": "CKD", "context": "family", "p_yes": 0.005911069456487894}
+{"note_id": 178, "condition": "sepsis", "surface": "sepsis", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 178, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 178, "condition": "cirrhosis", "surface": "cirrhosis", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 178, "condition": "heart failure", "surface": "HFrEF", "context": "present", "p_yes": 0.3208213150501251}
+{"note_id": 178, "condition": "chronic kidney disease", "surface": "CKD", "context": "possible", "p_yes": 0.007577241398394108}
+{"note_id": 179, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 179, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 179, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 179, "condition": "hypertension", "surface": "high blood pressure", "context": "present", "p_yes": 0.037326883524656296}
+{"note_id": 179, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 179, "condition": "stroke", "surface": "cerebrovascular accident", "context": "present", "p_yes": 0.0007096704212017357}
+{"note_id": 180, "condition": "heart failure", "surface": "heart failure", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 180, "condition": "type 2 diabetes", "surface": "DM2", "context": "family", "p_yes": 0.00970847625285387}
+{"note_id": 180, "condition": "cirrhosis", "surface": "cirrhosis", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 180, "condition": "myocardial infarction", "surface": "heart attack", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 181, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "possible", "p_yes": 0.005911069456487894}
+{"note_id": 181, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 181, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 182, "condition": "breast cancer", "surface": "breast cancer", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 182, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 182, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 183, "condition": "heart failure", "surface": "CHF", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 183, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.002800926798954606}
+{"note_id": 183, "condition": "hypertension", "surface": "high blood pressure", "context": "family", "p_yes": 0.00247262348420918}
+{"note_id": 183, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 183, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 183, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 184, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 184, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 184, "condition": "breast cancer", "surface": "breast cancer", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 184, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 185, "condition": "chronic kidney disease", "surface": "CKD", "context": "possible", "p_yes": 0.007577241398394108}
+{"note_id": 185, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "possible", "p_yes": 0.0004878571489825845}
+{"note_id": 185, "condition": "GERD", "surface": "GERD", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 185, "condition": "myocardial infarction", "surface": "MI", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 185, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "possible", "p_yes": 0.00037998449988663197}
+{"note_id": 186, "condition": "hypertension", "surface": "hypertension", "context": "family", "p_yes": 0.0035936026833951473}
+{"note_id": 186, "condition": "GERD", "surface": "GERD", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 186, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "family", "p_yes": 0.014063626527786255}
+{"note_id": 186, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "family", "p_yes": 0.004609571769833565}
+{"note_id": 186, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 187, "condition": "anemia", "surface": "anemia", "context": "negated", "p_yes": 0.002800926798954606}
+{"note_id": 187, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 187, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 188, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 188, "condition": "breast cancer", "surface": "breast carcinoma", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 188, "condition": "depression", "surface": "major depressive disorder", "context": "present", "p_yes": 0.06008664891123772}
+{"note_id": 188, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.07585818320512772}
+{"note_id": 189, "condition": "hypertension", "surface": "hypertension", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 189, "condition": "type 2 diabetes", "surface": "T2DM", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 189, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 189, "condition": "COPD", "surface": "emphysema", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 190, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 190, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 190, "condition": "GERD", "surface": "GERD", "context": "possible", "p_yes": 0.0004305570910219103}
+{"note_id": 191, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.0015011822106316686}
+{"note_id": 191, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 191, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 192, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 192, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 192, "condition": "GERD", "surface": "GERD", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 192, "condition": "atrial fibrillation", "surface": "AFib", "context": "possible", "p_yes": 0.010986942797899246}
+{"note_id": 192, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 193, "condition": "hypertension", "surface": "high blood pressure", "context": "negated", "p_yes": 0.0035936026833951473}
+{"note_id": 193, "condition": "pneumonia", "surface": "pneumonia", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 193, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 193, "condition": "depression", "surface": "MDD", "context": "present", "p_yes": 0.010986942797899246}
+{"note_id": 193, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 193, "condition": "deep vein thrombosis", "surface": "DVT", "context": "possible", "p_yes": 0.005911069456487894}
+{"note_id": 194, "condition": "atrial fibrillation", "surface": "AFib", "context": "present", "p_yes": 0.18242551386356354}
+{"note_id": 194, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 194, "condition": "asthma", "surface": "reactive airway disease", "context": "family", "p_yes": 0.0011695101857185364}
+{"note_id": 194, "condition": "urinary tract infection", "surface": "UTI", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 194, "condition": "hypertension", "surface": "high blood pressure", "context": "present", "p_yes": 0.04742587357759476}
+{"note_id": 194, "condition": "stroke", "surface": "stroke", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 195, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 195, "condition": "atrial fibrillation", "surface": "AFib", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 195, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 195, "condition": "depression", "surface": "major depressive disorder", "context": "possible", "p_yes": 0.002800926798954606}
+{"note_id": 195, "condition": "pulmonary embolism", "surface": "PE", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 196, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.00033535013790242374}
+{"note_id": 196, "condition": "deep vein thrombosis", "surface": "DVT", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 196, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 196, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 197, "condition": "chronic kidney disease", "surface": "CKD", "context": "possible", "p_yes": 0.0031726828310638666}
+{"note_id": 197, "condition": "cirrhosis", "surface": "cirrhosis", "context": "possible", "p_yes": 0.0004305570910219103}
+{"note_id": 197, "condition": "anemia", "surface": "low hemoglobin", "context": "possible", "p_yes": 0.002800926798954606}
+{"note_id": 197, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 197, "condition": "heart failure", "surface": "CHF", "context": "family", "p_yes": 0.006692850962281227}
+{"note_id": 198, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 198, "condition": "hypertension", "surface": "hypertension", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 198, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 198, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 198, "condition": "sepsis", "surface": "sepsis", "context": "present", "p_yes": 0.010986942797899246}
+{"note_id": 198, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 199, "condition": "sepsis", "surface": "septic shock", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 199, "condition": "stroke", "surface": "CVA", "context": "negated", "p_yes": 0.005220125894993544}
+{"note_id": 199, "condition": "asthma", "surface": "asthma", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 199, "condition": "cirrhosis", "surface": "cirrhosis", "context": "family", "p_yes": 0.014063626527786255}
+{"note_id": 200, "condition": "type 2 diabetes", "surface": "T2DM", "context": "present", "p_yes": 0.03308597952127457}
+{"note_id": 200, "condition": "heart failure", "surface": "heart failure", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 200, "condition": "chronic kidney disease", "surface": "CKD", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 201, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 201, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 201, "condition": "GERD", "surface": "acid reflux", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 201, "condition": "type 2 diabetes", "surface": "DM2", "context": "negated", "p_yes": 0.00247262348420918}
+{"note_id": 202, "condition": "depression", "surface": "major depressive disorder", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 202, "condition": "pulmonary embolism", "surface": "PE", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 202, "condition": "GERD", "surface": "GERD", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 202, "condition": "asthma", "surface": "reactive airway disease", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 203, "condition": "hypertension", "surface": "high blood pressure", "context": "present", "p_yes": 0.0017007224960252643}
+{"note_id": 203, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 203, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.0013250223128125072}
+{"note_id": 203, "condition": "asthma", "surface": "reactive airway disease", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 203, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 204, "condition": "stroke", "surface": "cerebrovascular accident", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 204, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 204, "condition": "type 2 diabetes", "surface": "DM2", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 205, "condition": "heart failure", "surface": "HFrEF", "context": "negated", "p_yes": 0.00970847625285387}
+{"note_id": 205, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 205, "condition": "COPD", "surface": "COPD", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 205, "condition": "breast cancer", "surface": "breast carcinoma", "context": "possible", "p_yes": 0.0006263342220336199}
+{"note_id": 205, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 206, "condition": "pulmonary embolism", "surface": "PE", "context": "family", "p_yes": 0.007577241398394108}
+{"note_id": 206, "condition": "asthma", "surface": "asthma", "context": "family", "p_yes": 0.0013250223128125072}
+{"note_id": 206, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 206, "condition": "type 2 diabetes", "surface": "DM2", "context": "present", "p_yes": 0.16451646387577057}
+{"note_id": 206, "condition": "sepsis", "surface": "septic shock", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 206, "condition": "myocardial infarction", "surface": "MI", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 207, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.010986942797899246}
+{"note_id": 207, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.00033535013790242374}
+{"note_id": 207, "condition": "heart failure", "surface": "heart failure", "context": "possible", "p_yes": 0.0006263342220336199}
+{"note_id": 207, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 207, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 208, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.00015843621804378927}
+{"note_id": 208, "condition": "asthma", "surface": "asthma", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 208, "condition": "hypertension", "surface": "high blood pressure", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 208, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 208, "condition": "type 2 diabetes", "surface": "DM2", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 208, "condition": "breast cancer", "surface": "breast carcinoma", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 209, "condition": "atrial fibrillation", "surface": "AF", "context": "possible", "p_yes": 0.0035936026833951473}
+{"note_id": 209, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 209, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 209, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "family", "p_yes": 0.0035936026833951473}
+{"note_id": 209, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 210, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 210, "condition": "sepsis", "surface": "sepsis", "context": "possible", "p_yes": 0.0010322310263291001}
+{"note_id": 210, "condition": "type 2 diabetes", "surface": "T2DM", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 210, "condition": "stroke", "surface": "CVA", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 211, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.0017007224960252643}
+{"note_id": 211, "condition": "breast cancer", "surface": "breast cancer", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 211, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 212, "condition": "GERD", "surface": "acid reflux", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 212, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 212, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "family", "p_yes": 0.00970847625285387}
+{"note_id": 212, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 212, "condition": "pneumonia", "surface": "pneumonia", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 213, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.00247262348420918}
+{"note_id": 213, "condition": "cirrhosis", "surface": "cirrhosis", "context": "family", "p_yes": 0.002800926798954606}
+{"note_id": 213, "condition": "pulmonary embolism", "surface": "PE", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 213, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 213, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 213, "condition": "atrial fibrillation", "surface": "AF", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 214, "condition": "breast cancer", "surface": "breast cancer", "context": "possible", "p_yes": 0.000552778597921133}
+{"note_id": 214, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 214, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 215, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.13296423852443695}
+{"note_id": 215, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 215, "condition": "asthma", "surface": "asthma", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 215, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.11920291185379028}
+{"note_id": 216, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 216, "condition": "stroke", "surface": "CVA", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 216, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 217, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 217, "condition": "asthma", "surface": "reactive airway disease", "context": "family", "p_yes": 0.0013250223128125072}
+{"note_id": 217, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 217, "condition": "pneumonia", "surface": "pneumonia", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 217, "condition": "type 2 diabetes", "surface": "DM2", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 218, "condition": "depression", "surface": "depression", "context": "family", "p_yes": 0.004070138093084097}
+{"note_id": 218, "condition": "sepsis", "surface": "septic shock", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 218, "condition": "heart failure", "surface": "heart failure", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 218, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 218, "condition": "myocardial infarction", "surface": "heart attack", "context": "present", "p_yes": 0.07585818320512772}
+{"note_id": 219, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.005220125894993544}
+{"note_id": 219, "condition": "depression", "surface": "MDD", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 219, "condition": "COPD", "surface": "emphysema", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 219, "condition": "atrial fibrillation", "surface": "AF", "context": "family", "p_yes": 0.006692850962281227}
+{"note_id": 219, "condition": "hypertension", "surface": "hypertension", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 219, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 220, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 220, "condition": "depression", "surface": "major depressive disorder", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 220, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 220, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 220, "condition": "urinary tract infection", "surface": "UTI", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 220, "condition": "anemia", "surface": "anemia", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 221, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.004609571769833565}
+{"note_id": 221, "condition": "hypertension", "surface": "high blood pressure", "context": "family", "p_yes": 0.007577241398394108}
+{"note_id": 221, "condition": "stroke", "surface": "stroke", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 221, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 221, "condition": "deep vein thrombosis", "surface": "DVT", "context": "family", "p_yes": 0.006692850962281227}
+{"note_id": 222, "condition": "COPD", "surface": "COPD", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 222, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 222, "condition": "pneumonia", "surface": "CAP", "context": "present", "p_yes": 0.0008040859247557819}
+{"note_id": 222, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 222, "condition": "hypertension", "surface": "hypertension", "context": "possible", "p_yes": 0.000552778597921133}
+{"note_id": 222, "condition": "depression", "surface": "major depressive disorder", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 223, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 223, "condition": "pneumonia", "surface": "pneumonia", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 223, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 223, "condition": "cirrhosis", "surface": "cirrhosis", "context": "negated", "p_yes": 0.00023050671734381467}
+{"note_id": 223, "condition": "urinary tract infection", "surface": "UTI", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 224, "condition": "type 2 diabetes", "surface": "T2DM", "context": "family", "p_yes": 0.006692850962281227}
+{"note_id": 224, "condition": "hypertension", "surface": "hypertension", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 224, "condition": "pneumonia", "surface": "CAP", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 225, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 225, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 225, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 226, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 226, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.0015011822106316686}
+{"note_id": 226, "condition": "myocardial infarction", "surface": "heart attack", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 226, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 226, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "possible", "p_yes": 0.0009110512328334153}
+{"note_id": 227, "condition": "GERD", "surface": "acid reflux", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 227, "condition": "chronic kidney disease", "surface": "CKD", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 227, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.04742587357759476}
+{"note_id": 227, "condition": "hypertension", "surface": "high blood pressure", "context": "present", "p_yes": 0.06008664891123772}
+{"note_id": 227, "condition": "stroke", "surface": "stroke", "context": "present", "p_yes": 0.010986942797899246}
+{"note_id": 228, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 228, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.053403329104185104}
+{"note_id": 228, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 228, "condition": "myocardial infarction", "surface": "MI", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 229, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.07585818320512772}
+{"note_id": 229, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 229, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 229, "condition": "stroke", "surface": "stroke", "context": "family", "p_yes": 0.00247262348420918}
+{"note_id": 229, "condition": "urinary tract infection", "surface": "UTI", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 229, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 230, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.22270014882087708}
+{"note_id": 230, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "present", "p_yes": 0.10669060051441193}
+{"note_id": 230, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 231, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 231, "condition": "hypertension", "surface": "hypertension", "context": "family", "p_yes": 0.008577484637498856}
+{"note_id": 231, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 232, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 232, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "possible", "p_yes": 0.0035936026833951473}
+{"note_id": 232, "condition": "type 2 diabetes", "surface": "T2DM", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 232, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 232, "condition": "COPD", "surface": "emphysema", "context": "family", "p_yes": 0.0006263342220336199}
+{"note_id": 232, "condition": "deep vein thrombosis", "surface": "DVT", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 233, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 233, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.0001795279822545126}
+{"note_id": 233, "condition": "depression", "surface": "MDD", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 234, "condition": "GERD", "surface": "GERD", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 234, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 234, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 234, "condition": "sepsis", "surface": "septic shock", "context": "family", "p_yes": 0.0010322310263291001}
+{"note_id": 234, "condition": "asthma", "surface": "reactive airway disease", "context": "family", "p_yes": 0.0009110512328334153}
+{"note_id": 234, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "possible", "p_yes": 0.0035936026833951473}
+{"note_id": 235, "condition": "stroke", "surface": "cerebrovascular accident", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 235, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.0006263342220336199}
+{"note_id": 235, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 235, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.020332353189587593}
+{"note_id": 235, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "possible", "p_yes": 0.0010322310263291001}
+{"note_id": 235, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 236, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 236, "condition": "asthma", "surface": "reactive airway disease", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 236, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.014063626527786255}
+{"note_id": 236, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "family", "p_yes": 0.006692850962281227}
+{"note_id": 236, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.04742587357759476}
+{"note_id": 236, "condition": "cirrhosis", "surface": "cirrhosis", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 237, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 237, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 237, "condition": "chronic kidney disease", "surface": "CKD", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 237, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 237, "condition": "heart failure", "surface": "HFrEF", "context": "present", "p_yes": 0.3486451804637909}
+{"note_id": 238, "condition": "heart failure", "surface": "HFrEF", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 238, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 238, "condition": "sepsis", "surface": "septic shock", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 238, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 239, "condition": "asthma", "surface": "asthma", "context": "possible", "p_yes": 0.0006263342220336199}
+{"note_id": 239, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 239, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 239, "condition": "cirrhosis", "surface": "cirrhosis", "context": "possible", "p_yes": 0.00037998449988663197}
+{"note_id": 240, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 240, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.04742587357759476}
+{"note_id": 240, "condition": "asthma", "surface": "reactive airway disease", "context": "possible", "p_yes": 0.0006263342220336199}
+{"note_id": 241, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.00012339458044152707}
+{"note_id": 241, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "negated", "p_yes": 0.00010889690020121634}
+{"note_id": 241, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.04742587357759476}
+{"note_id": 241, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.562176525592804}
+{"note_id": 241, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 242, "condition": "heart failure", "surface": "heart failure", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 242, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.0019267345778644085}
+{"note_id": 242, "condition": "depression", "surface": "major depressive disorder", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 242, "condition": "hypertension", "surface": "hypertension", "context": "negated", "p_yes": 0.00247262348420918}
+{"note_id": 242, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 243, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.06754668802022934}
+{"note_id": 243, "condition": "hypertension", "surface": "high blood pressure", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 243, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.07585818320512772}
+{"note_id": 243, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 243, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 244, "condition": "stroke", "surface": "cerebrovascular accident", "context": "family", "p_yes": 0.0009110512328334153}
+{"note_id": 244, "condition": "urinary tract infection", "surface": "UTI", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 244, "condition": "pneumonia", "surface": "CAP", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 244, "condition": "heart failure", "surface": "CHF", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 244, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "possible", "p_yes": 0.0010322310263291001}
+{"note_id": 245, "condition": "breast cancer", "surface": "breast carcinoma", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 245, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "present", "p_yes": 0.00247262348420918}
+{"note_id": 245, "condition": "deep vein thrombosis", "surface": "DVT", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 246, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 246, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "family", "p_yes": 0.0011695101857185364}
+{"note_id": 246, "condition": "depression", "surface": "MDD", "context": "present", "p_yes": 0.0019267345778644085}
+{"note_id": 246, "condition": "asthma", "surface": "reactive airway disease", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 246, "condition": "COPD", "surface": "emphysema", "context": "present", "p_yes": 0.0013250223128125072}
+{"note_id": 247, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.00970847625285387}
+{"note_id": 247, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 247, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 247, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 247, "condition": "type 2 diabetes", "surface": "T2DM", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 247, "condition": "depression", "surface": "major depressive disorder", "context": "negated", "p_yes": 0.00020342698553577065}
+{"note_id": 248, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 248, "condition": "sepsis", "surface": "sepsis", "context": "present", "p_yes": 0.0008040859247557819}
+{"note_id": 248, "condition": "depression", "surface": "depression", "context": "family", "p_yes": 0.0008040859247557819}
+{"note_id": 248, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 249, "condition": "asthma", "surface": "reactive airway disease", "context": "present", "p_yes": 0.0006263342220336199}
+{"note_id": 249, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 249, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 249, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "possible", "p_yes": 0.00037998449988663197}
+{"note_id": 249, "condition": "depression", "surface": "MDD", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 249, "condition": "GERD", "surface": "acid reflux", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 250, "condition": "hypertension", "surface": "HTN", "context": "possible", "p_yes": 0.0010322310263291001}
+{"note_id": 250, "condition": "heart failure", "surface": "heart failure", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 250, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 250, "condition": "myocardial infarction", "surface": "heart attack", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 250, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "negated", "p_yes": 0.0001795279822545126}
+{"note_id": 251, "condition": "deep vein thrombosis", "surface": "DVT", "context": "possible", "p_yes": 0.0015011822106316686}
+{"note_id": 251, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 251, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "present", "p_yes": 0.037326883524656296}
+{"note_id": 251, "condition": "heart failure", "surface": "HFrEF", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 251, "condition": "pneumonia", "surface": "pneumonia", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 251, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 252, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 252, "condition": "COPD", "surface": "emphysema", "context": "present", "p_yes": 0.0013250223128125072}
+{"note_id": 252, "condition": "hypertension", "surface": "high blood pressure", "context": "present", "p_yes": 0.010986942797899246}
+{"note_id": 252, "condition": "stroke", "surface": "CVA", "context": "present", "p_yes": 0.00247262348420918}
+{"note_id": 252, "condition": "atrial fibrillation", "surface": "AF", "context": "negated", "p_yes": 0.0035936026833951473}
+{"note_id": 252, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 253, "condition": "depression", "surface": "major depressive disorder", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 253, "condition": "myocardial infarction", "surface": "MI", "context": "present", "p_yes": 0.08509904891252518}
+{"note_id": 253, "condition": "cirrhosis", "surface": "cirrhosis", "context": "family", "p_yes": 0.010986942797899246}
+{"note_id": 253, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 253, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "family", "p_yes": 0.0009110512328334153}
+{"note_id": 254, "condition": "myocardial infarction", "surface": "myocardial infarction", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 254, "condition": "type 2 diabetes", "surface": "T2DM", "context": "possible", "p_yes": 0.005220125894993544}
+{"note_id": 254, "condition": "pulmonary embolism", "surface": "PE", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 254, "condition": "deep vein thrombosis", "surface": "DVT", "context": "possible", "p_yes": 0.0035936026833951473}
+{"note_id": 255, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 255, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.00247262348420918}
+{"note_id": 255, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 255, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "present", "p_yes": 0.0010322310263291001}
+{"note_id": 256, "condition": "GERD", "surface": "acid reflux", "context": "present", "p_yes": 0.0017007224960252643}
+{"note_id": 256, "condition": "atrial fibrillation", "surface": "AFib", "context": "family", "p_yes": 0.0035936026833951473}
+{"note_id": 256, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.0013250223128125072}
+{"note_id": 256, "condition": "chronic kidney disease", "surface": "CKD", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 256, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.00247262348420918}
+{"note_id": 256, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 257, "condition": "pulmonary embolism", "surface": "PE", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 257, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 257, "condition": "anemia", "surface": "low hemoglobin", "context": "possible", "p_yes": 0.010986942797899246}
+{"note_id": 257, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 258, "condition": "chronic kidney disease", "surface": "CKD", "context": "family", "p_yes": 0.004070138093084097}
+{"note_id": 258, "condition": "anemia", "surface": "anemia", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 258, "condition": "heart failure", "surface": "heart failure", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 258, "condition": "myocardial infarction", "surface": "heart attack", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 258, "condition": "depression", "surface": "depression", "context": "family", "p_yes": 0.0015011822106316686}
+{"note_id": 258, "condition": "atrial fibrillation", "surface": "AF", "context": "possible", "p_yes": 0.0031726828310638666}
+{"note_id": 259, "condition": "atrial fibrillation", "surface": "AF", "context": "negated", "p_yes": 0.002182716503739357}
+{"note_id": 259, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 259, "condition": "sepsis", "surface": "sepsis", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 259, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 259, "condition": "GERD", "surface": "GERD", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 260, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 260, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 260, "condition": "anemia", "surface": "low hemoglobin", "context": "possible", "p_yes": 0.005911069456487894}
+{"note_id": 260, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.04208773002028465}
+{"note_id": 260, "condition": "hypertension", "surface": "HTN", "context": "possible", "p_yes": 0.0017007224960252643}
+{"note_id": 261, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.0008040859247557819}
+{"note_id": 261, "condition": "hypertension", "surface": "high blood pressure", "context": "negated", "p_yes": 0.00247262348420918}
+{"note_id": 261, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 261, "condition": "atrial fibrillation", "surface": "AF", "context": "family", "p_yes": 0.006692850962281227}
+{"note_id": 262, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 262, "condition": "GERD", "surface": "GERD", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 262, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 262, "condition": "anemia", "surface": "anemia", "context": "present", "p_yes": 0.04742587357759476}
+{"note_id": 263, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 263, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "family", "p_yes": 0.006692850962281227}
+{"note_id": 263, "condition": "stroke", "surface": "stroke", "context": "family", "p_yes": 0.0011695101857185364}
+{"note_id": 263, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 263, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "present", "p_yes": 0.03308597952127457}
+{"note_id": 263, "condition": "atrial fibrillation", "surface": "AFib", "context": "negated", "p_yes": 0.0031726828310638666}
+{"note_id": 264, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "present", "p_yes": 0.0015011822106316686}
+{"note_id": 264, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 264, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 264, "condition": "sepsis", "surface": "septic shock", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 265, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 265, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 265, "condition": "myocardial infarction", "surface": "heart attack", "context": "present", "p_yes": 0.0008040859247557819}
+{"note_id": 265, "condition": "urinary tract infection", "surface": "UTI", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 265, "condition": "depression", "surface": "depression", "context": "possible", "p_yes": 0.0010322310263291001}
+{"note_id": 265, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 266, "condition": "heart failure", "surface": "heart failure", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 266, "condition": "anemia", "surface": "anemia", "context": "family", "p_yes": 0.010986942797899246}
+{"note_id": 266, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.08509904891252518}
+{"note_id": 266, "condition": "stroke", "surface": "cerebrovascular accident", "context": "present", "p_yes": 0.006692850962281227}
+{"note_id": 267, "condition": "COPD", "surface": "COPD", "context": "present", "p_yes": 0.0019267345778644085}
+{"note_id": 267, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 267, "condition": "type 2 diabetes", "surface": "DM2", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 267, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.13296423852443695}
+{"note_id": 268, "condition": "hypertension", "surface": "hypertension", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 268, "condition": "atrial fibrillation", "surface": "AFib", "context": "possible", "p_yes": 0.00247262348420918}
+{"note_id": 268, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 269, "condition": "pneumonia", "surface": "CAP", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 269, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "possible", "p_yes": 0.0011695101857185364}
+{"note_id": 269, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 270, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 270, "condition": "asthma", "surface": "reactive airway disease", "context": "possible", "p_yes": 0.0006263342220336199}
+{"note_id": 270, "condition": "breast cancer", "surface": "breast carcinoma", "context": "possible", "p_yes": 0.0007096704212017357}
+{"note_id": 270, "condition": "atrial fibrillation", "surface": "AF", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 270, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 271, "condition": "depression", "surface": "MDD", "context": "possible", "p_yes": 0.002182716503739357}
+{"note_id": 271, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "negated", "p_yes": 0.00037998449988663197}
+{"note_id": 271, "condition": "type 2 diabetes", "surface": "DM2", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 271, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 272, "condition": "GERD", "surface": "GERD", "context": "negated", "p_yes": 0.00023050671734381467}
+{"note_id": 272, "condition": "sepsis", "surface": "sepsis", "context": "possible", "p_yes": 0.0006263342220336199}
+{"note_id": 272, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 272, "condition": "pneumonia", "surface": "pneumonia", "context": "possible", "p_yes": 0.000552778597921133}
+{"note_id": 272, "condition": "anemia", "surface": "anemia", "context": "possible", "p_yes": 0.00033535013790242374}
+{"note_id": 273, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.022977370768785477}
+{"note_id": 273, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 273, "condition": "anemia", "surface": "low hemoglobin", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 273, "condition": "breast cancer", "surface": "breast cancer", "context": "family", "p_yes": 0.0017007224960252643}
+{"note_id": 274, "condition": "COPD", "surface": "emphysema", "context": "present", "p_yes": 0.0009110512328334153}
+{"note_id": 274, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "negated", "p_yes": 0.00012339458044152707}
+{"note_id": 274, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.00010889690020121634}
+{"note_id": 274, "condition": "asthma", "surface": "reactive airway disease", "context": "possible", "p_yes": 0.0004878571489825845}
+{"note_id": 274, "condition": "pneumonia", "surface": "pneumonia", "context": "negated", "p_yes": 0.00023050671734381467}
+{"note_id": 275, "condition": "pulmonary embolism", "surface": "PE", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 275, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.08509904891252518}
+{"note_id": 275, "condition": "stroke", "surface": "cerebrovascular accident", "context": "present", "p_yes": 0.0019267345778644085}
+{"note_id": 275, "condition": "heart failure", "surface": "heart failure", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 276, "condition": "type 2 diabetes", "surface": "T2DM", "context": "present", "p_yes": 0.01590639166533947}
+{"note_id": 276, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.0010322310263291001}
+{"note_id": 276, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.0004878571489825845}
+{"note_id": 277, "condition": "asthma", "surface": "reactive airway disease", "context": "family", "p_yes": 0.0010322310263291001}
+{"note_id": 277, "condition": "hypertension", "surface": "hypertension", "context": "present", "p_yes": 0.005220125894993544}
+{"note_id": 277, "condition": "GERD", "surface": "GERD", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 277, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 278, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 278, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 278, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "possible", "p_yes": 0.0006263342220336199}
+{"note_id": 279, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "possible", "p_yes": 0.0004305570910219103}
+{"note_id": 279, "condition": "hypertension", "surface": "hypertension", "context": "possible", "p_yes": 0.0006263342220336199}
+{"note_id": 279, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "negated", "p_yes": 0.00015843621804378927}
+{"note_id": 279, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "possible", "p_yes": 0.0004878571489825845}
+{"note_id": 280, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 280, "condition": "heart failure", "surface": "CHF", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 280, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 280, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "possible", "p_yes": 0.0019267345778644085}
+{"note_id": 280, "condition": "hypothyroidism", "surface": "hypothyroidism", "context": "negated", "p_yes": 0.00020342698553577065}
+{"note_id": 281, "condition": "hypertension", "surface": "high blood pressure", "context": "present", "p_yes": 0.01798621006309986}
+{"note_id": 281, "condition": "stroke", "surface": "CVA", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 281, "condition": "urinary tract infection", "surface": "UTI", "context": "negated", "p_yes": 0.00247262348420918}
+{"note_id": 282, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.005911069456487894}
+{"note_id": 282, "condition": "atrial fibrillation", "surface": "AF", "context": "possible", "p_yes": 0.005220125894993544}
+{"note_id": 282, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 282, "condition": "hypertension", "surface": "HTN", "context": "negated", "p_yes": 0.0011695101857185364}
+{"note_id": 282, "condition": "myocardial infarction", "surface": "heart attack", "context": "negated", "p_yes": 0.0013250223128125072}
+{"note_id": 282, "condition": "depression", "surface": "MDD", "context": "possible", "p_yes": 0.006692850962281227}
+{"note_id": 283, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "present", "p_yes": 0.014063626527786255}
+{"note_id": 283, "condition": "cirrhosis", "surface": "liver cirrhosis", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 283, "condition": "breast cancer", "surface": "breast cancer", "context": "possible", "p_yes": 0.0004878571489825845}
+{"note_id": 283, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.00020342698553577065}
+{"note_id": 283, "condition": "pulmonary embolism", "surface": "PE", "context": "family", "p_yes": 0.005220125894993544}
+{"note_id": 284, "condition": "chronic kidney disease", "surface": "chronic kidney disease", "context": "negated", "p_yes": 0.0004305570910219103}
+{"note_id": 284, "condition": "hypertension", "surface": "HTN", "context": "family", "p_yes": 0.004070138093084097}
+{"note_id": 284, "condition": "type 2 diabetes", "surface": "T2DM", "context": "possible", "p_yes": 0.006692850962281227}
+{"note_id": 284, "condition": "heart failure", "surface": "CHF", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 285, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "negated", "p_yes": 0.0004878571489825845}
+{"note_id": 285, "condition": "atrial fibrillation", "surface": "atrial fibrillation", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 285, "condition": "stroke", "surface": "stroke", "context": "possible", "p_yes": 0.002800926798954606}
+{"note_id": 285, "condition": "sepsis", "surface": "septic shock", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 285, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "possible", "p_yes": 0.0013250223128125072}
+{"note_id": 286, "condition": "asthma", "surface": "reactive airway disease", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 286, "condition": "pneumonia", "surface": "pneumonia", "context": "present", "p_yes": 0.007577241398394108}
+{"note_id": 286, "condition": "chronic kidney disease", "surface": "CKD", "context": "family", "p_yes": 0.002182716503739357}
+{"note_id": 286, "condition": "myocardial infarction", "surface": "heart attack", "context": "present", "p_yes": 0.002182716503739357}
+{"note_id": 286, "condition": "heart failure", "surface": "CHF", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 286, "condition": "atrial fibrillation", "surface": "AFib", "context": "present", "p_yes": 0.008577484637498856}
+{"note_id": 287, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.16451646387577057}
+{"note_id": 287, "condition": "sepsis", "surface": "sepsis", "context": "family", "p_yes": 0.0031726828310638666}
+{"note_id": 287, "condition": "breast cancer", "surface": "breast carcinoma", "context": "family", "p_yes": 0.0019267345778644085}
+{"note_id": 288, "condition": "hypothyroidism", "surface": "underactive thyroid", "context": "family", "p_yes": 0.007577241398394108}
+{"note_id": 288, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "present", "p_yes": 0.0035936026833951473}
+{"note_id": 288, "condition": "breast cancer", "surface": "breast carcinoma", "context": "present", "p_yes": 0.11920291185379028}
+{"note_id": 288, "condition": "chronic kidney disease", "surface": "CKD", "context": "present", "p_yes": 0.16451646387577057}
+{"note_id": 288, "condition": "COPD", "surface": "chronic obstructive pulmonary disease", "context": "negated", "p_yes": 0.002800926798954606}
+{"note_id": 289, "condition": "stroke", "surface": "CVA", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 289, "condition": "cirrhosis", "surface": "cirrhosis", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 289, "condition": "deep vein thrombosis", "surface": "DVT", "context": "present", "p_yes": 0.10669060051441193}
+{"note_id": 289, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 289, "condition": "anemia", "surface": "anemia", "context": "possible", "p_yes": 0.004609571769833565}
+{"note_id": 290, "condition": "pneumonia", "surface": "pneumonia", "context": "present", "p_yes": 0.037326883524656296}
+{"note_id": 290, "condition": "depression", "surface": "depression", "context": "present", "p_yes": 0.004609571769833565}
+{"note_id": 290, "condition": "sepsis", "surface": "septic shock", "context": "present", "p_yes": 0.004070138093084097}
+{"note_id": 290, "condition": "COPD", "surface": "COPD", "context": "family", "p_yes": 0.00247262348420918}
+{"note_id": 291, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 291, "condition": "breast cancer", "surface": "breast cancer", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 291, "condition": "heart failure", "surface": "CHF", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 291, "condition": "deep vein thrombosis", "surface": "deep vein thrombosis", "context": "negated", "p_yes": 0.00020342698553577065}
+{"note_id": 291, "condition": "urinary tract infection", "surface": "urinary tract infection", "context": "present", "p_yes": 0.002800926798954606}
+{"note_id": 292, "condition": "stroke", "surface": "stroke", "context": "negated", "p_yes": 0.00020342698553577065}
+{"note_id": 292, "condition": "pulmonary embolism", "surface": "pulmonary embolism", "context": "negated", "p_yes": 0.00020342698553577065}
+{"note_id": 292, "condition": "urinary tract infection", "surface": "UTI", "context": "negated", "p_yes": 0.000552778597921133}
+{"note_id": 292, "condition": "breast cancer", "surface": "breast cancer", "context": "negated", "p_yes": 0.0002611903182696551}
+{"note_id": 293, "condition": "pulmonary embolism", "surface": "PE", "context": "present", "p_yes": 0.012431650422513485}
+{"note_id": 293, "condition": "heart failure", "surface": "heart failure", "context": "present", "p_yes": 0.08509904891252518}
+{"note_id": 293, "condition": "chronic kidney disease", "surface": "CKD", "context": "family", "p_yes": 0.0035936026833951473}
+{"note_id": 293, "condition": "breast cancer", "surface": "breast cancer", "context": "negated", "p_yes": 0.0001795279822545126}
+{"note_id": 293, "condition": "hypertension", "surface": "HTN", "context": "present", "p_yes": 0.02931223064661026}
+{"note_id": 294, "condition": "type 2 diabetes", "surface": "type 2 diabetes", "context": "present", "p_yes": 0.29421496391296387}
+{"note_id": 294, "condition": "depression", "surface": "MDD", "context": "negated", "p_yes": 0.0009110512328334153}
+{"note_id": 294, "condition": "myocardial infarction", "surface": "heart attack", "context": "family", "p_yes": 0.0004878571489825845}
+{"note_id": 295, "condition": "type 2 diabetes", "surface": "DM2", "context": "possible", "p_yes": 0.004070138093084097}
+{"note_id": 295, "condition": "anemia", "surface": "low hemoglobin", "context": "negated", "p_yes": 0.0015011822106316686}
+{"note_id": 295, "condition": "stroke", "surface": "stroke", "context": "possible", "p_yes": 0.00037998449988663197}
+{"note_id": 295, "condition": "depression", "surface": "major depressive disorder", "context": "negated", "p_yes": 0.0007096704212017357}
+{"note_id": 296, "condition": "asthma", "surface": "reactive airway disease", "context": "family", "p_yes": 0.0011695101857185364}
+{"note_id": 296, "condition": "sepsis", "surface": "septic shock", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 296, "condition": "stroke", "surface": "cerebrovascular accident", "context": "family", "p_yes": 0.0006263342220336199}
+{"note_id": 296, "condition": "cirrhosis", "surface": "cirrhosis", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 296, "condition": "pneumonia", "surface": "community-acquired pneumonia", "context": "negated", "p_yes": 0.0019267345778644085}
+{"note_id": 297, "condition": "heart failure", "surface": "heart failure", "context": "present", "p_yes": 0.0031726828310638666}
+{"note_id": 297, "condition": "breast cancer", "surface": "breast cancer", "context": "negated", "p_yes": 0.00033535013790242374}
+{"note_id": 297, "condition": "asthma", "surface": "asthma", "context": "present", "p_yes": 0.0011695101857185364}
+{"note_id": 298, "condition": "myocardial infarction", "surface": "MI", "context": "possible", "p_yes": 0.0008040859247557819}
+{"note_id": 298, "condition": "asthma", "surface": "asthma", "context": "negated", "p_yes": 0.00020342698553577065}
+{"note_id": 298, "condition": "pneumonia", "surface": "CAP", "context": "possible", "p_yes": 0.00033535013790242374}
+{"note_id": 298, "condition": "depression", "surface": "MDD", "context": "negated", "p_yes": 0.0006263342220336199}
+{"note_id": 298, "condition": "GERD", "surface": "gastroesophageal reflux disease", "context": "possible", "p_yes": 0.00033535013790242374}
+{"note_id": 299, "condition": "sepsis", "surface": "sepsis", "context": "negated", "p_yes": 0.00029595711384899914}
+{"note_id": 299, "condition": "type 2 diabetes", "surface": "DM2", "context": "negated", "p_yes": 0.0017007224960252643}
+{"note_id": 299, "condition": "cirrhosis", "surface": "cirrhosis", "context": "present", "p_yes": 0.02595735527575016}
+{"note_id": 299, "condition": "hypertension", "surface": "HTN", "context": "family", "p_yes": 0.0031726828310638666}
