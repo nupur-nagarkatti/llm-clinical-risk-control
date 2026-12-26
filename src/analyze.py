@@ -3,7 +3,7 @@
 For each model:
   1. Discrimination - can P(Yes) separate present conditions from the traps? (AUROC)
   2. Calibration    - when the model says 80%, is it right 80% of the time? (ECE)
-                      plus temperature scaling, a one-parameter fix
+                      plus temperature scaling (temperature and bias), a two-parameter fix
   3. Error anatomy  - at the default 0.5 threshold, which contexts cause false diagnoses?
   4. Conformal risk control - choose the threshold on a calibration set so that the
                       expected per-note false-positive rate is provably <= alpha,

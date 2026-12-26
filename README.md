@@ -36,7 +36,7 @@ a decision threshold with a *mathematical guarantee* on the false-diagnosis rate
    the 3B model keeps 92% of true diagnoses, while the 0.5B model keeps 6%.
 3. **Raw LLM probabilities are badly calibrated.** All three models are strongly
    *underconfident* about "Yes". At the default 0.5 cut-off, the 1.5B model finds
-   0.6% of real diagnoses. A one-parameter temperature fit brings calibration error
+   0.6% of real diagnoses. A two-parameter refit of the log-odds (temperature plus a bias term) brings calibration error
    from 0.23–0.39 down to 0.03–0.06. Never use an LLM's raw probability as a
    threshold.
 4. **The question wording changes the model ranking.** The first prompt asked
